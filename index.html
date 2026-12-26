@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
   <!-- ?v= changes on every update so browsers never mix new HTML with old CSS / JS -->
-  <link rel="stylesheet" href="css/style.css?v=20261226-3">
-  <script src="js/main.js?v=20261226-3" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261226-4">
+  <script src="js/main.js?v=20261226-4" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -101,6 +101,19 @@
         <p class="section__sub">建築CG</p>
       </div>
       <div class="group" data-group="arch">
+        <p class="section__lead">住宅の図面から、家具まで入った3Dモデルを作る業務で、図面の読み取りから提出・報告までを一つの流れにしました。業務のモデルは非公開のため、画像はオリジナル作品です。</p>
+        <div class="flow">
+          <h3 class="group__title">DESIGN <span>しくみの全体</span></h3>
+          <ol class="flow__steps">
+            <li class="flow__step"><span class="flow__no">01</span><span class="flow__who flow__who--a">AI</span><h4>図面を読む</h4><p>住宅の図面（DXF・PDF）の線から、壁・窓・戸を取り出す。</p></li>
+            <li class="flow__step"><span class="flow__no">02</span><span class="flow__who flow__who--a">AI</span><h4>3Dを組む</h4><p>図面に無い決まりと、用意した部品（窓・戸など）を使って、Blenderでモデルを組み立てる。</p></li>
+            <li class="flow__step"><span class="flow__no">03</span><span class="flow__who flow__who--t">検査＋人</span><h4>検査と確認</h4><p>面の重なり、原点、名前などを数値で自動検査し、最後に人が仕上がりを確認する。</p></li>
+            <li class="flow__step"><span class="flow__no">04</span><span class="flow__who flow__who--a">AI</span><h4>提出する</h4><p>完成したモデルをGoogleドライブに提出する。</p></li>
+            <li class="flow__step"><span class="flow__no">05</span><span class="flow__who flow__who--a">AI</span><h4>報告する</h4><p>提出したことをBacklogで報告する。</p></li>
+          </ol>
+          <p class="flow__note">天井の高さ・壁の厚さ・窓の高さなど、図面に描かれていない決まりは文書にして、AIに数値を推測させない形にしました。作業はAI（Claude Code）が進め、図面と違う時の判断、仕上がりの確認、先方への報告の判断は人が持ちます。</p>
+        </div>
+        <h3 class="group__title">WORK <span>オリジナル作品</span></h3>
         <div class="grid">
           <article class="card" data-img="images/arch/house-model.jpg" data-w="1695" data-h="1435">
             <button class="card__open" type="button">
@@ -109,8 +122,8 @@
               <span class="card__title">HOUSE MODEL</span>
               <span class="card__jp">平屋住宅の3Dモデル（オリジナル作品）</span>
             </button>
-            <p class="card__desc">平面図をもとに、壁・窓・建具から、キッチン・ダイニング・寝室などの家具までをBlenderで組み立てた平屋住宅のモデル。業務では住宅の平面図（DXF）から1階・2階のモデルを制作しています（業務のモデルは非公開のため、オリジナル作品を掲載しています）。</p>
-            <ul class="tools"><li>Blender</li></ul>
+            <p class="card__desc">平面図をもとに、壁・窓・建具から、キッチン・ダイニング・寝室などの家具までをBlenderで組み立てた平屋住宅のモデル。</p>
+            <ul class="tools"><li>Blender</li><li>Claude Code</li><li>Python</li></ul>
           </article>
         </div>
       </div>
@@ -123,7 +136,19 @@
         <p class="section__sub">生成AIによるネオンサインの自動生成</p>
       </div>
       <div class="group" data-group="neon">
-        <p class="section__lead">開発したネオンサインの自動生成ツールで、ロゴ画像から、ネオンで作るための線画と点灯イメージを作成しています。掲載しているロゴはすべてオリジナルの架空のロゴです（左：元のロゴ／右：生成したネオンの点灯イメージ）。</p>
+        <p class="section__lead">ロゴの画像から、ネオンサインで作るための線画と点灯イメージを作るツールを開発しました。掲載しているロゴはすべてオリジナルの架空のロゴです。</p>
+        <div class="flow">
+          <h3 class="group__title">DESIGN <span>しくみの全体</span></h3>
+          <ol class="flow__steps">
+            <li class="flow__step"><img src="images/neon/flow-1.jpg" width="800" height="800" loading="lazy" alt="元のフクロウのロゴ"><span class="flow__no">01</span><span class="flow__who flow__who--h">人</span><h4>ロゴを入れる</h4><p>ロゴやイラストの画像と、希望の大きさを入れる。ロゴ・イラスト・写真など、画像の種類も選ぶ。</p></li>
+            <li class="flow__step"><img src="images/neon/flow-2.jpg" width="800" height="800" loading="lazy" alt="Geminiで描き直した1本線の線画"><span class="flow__no">02</span><span class="flow__who flow__who--a">AI</span><h4>線画に描き直す</h4><p>Geminiで、ネオンチューブで作れる1本線の線画に描き直す。字の入ったロゴは字を変えないなど、種類ごとに頼み方を用意。</p></li>
+            <li class="flow__step"><img src="images/neon/flow-3.jpg" width="800" height="800" loading="lazy" alt="線の近さや曲げを確かめた図"><span class="flow__no">03</span><span class="flow__who flow__who--t">自作ツール</span><h4>作れるかを確かめる</h4><p>線の長さ、線どうしの近さ、曲げのきつさを測り、作れない所に印を付ける。印の図をAIに渡して描き直させ、作れる大きさも探す。</p></li>
+            <li class="flow__step"><img src="images/neon/flow-4.jpg" width="800" height="800" loading="lazy" alt="オレンジに光るネオンの点灯見本"><span class="flow__no">04</span><span class="flow__who flow__who--t">自作ツール</span><h4>点灯見本を作る</h4><p>元のロゴの色に近いネオンの色で光らせた見本と、アクリル板に付けて壁に掛けた設置イメージを作る。</p></li>
+            <li class="flow__step"><img src="images/neon/flow-5.jpg" width="800" height="800" loading="lazy" alt="白い壁に掛けたネオンの設置イメージ"><span class="flow__no">05</span><span class="flow__who flow__who--h">人</span><h4>確認して案内する</h4><p>文字・デザイン・色を人が確認してから、お客さんへの案内に使う。</p></li>
+          </ol>
+          <p class="flow__note">AIに任せるのは線画の描き直しだけにして、作れるかどうかは自作のツールで数値で確かめ、最後は人が確認する流れにしています。</p>
+        </div>
+        <h3 class="group__title">EXAMPLES <span>生成例（左：元のロゴ／右：点灯イメージ）</span></h3>
         <div class="grid">
           <article class="card" data-img="images/neon/owl.jpg" data-w="1960" data-h="1000">
             <button class="card__open" type="button">

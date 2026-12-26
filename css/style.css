@@ -476,3 +476,27 @@ ul, ol { padding: 0; list-style: none; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- process flow (how a system is put together) ---------- */
+.flow { margin-bottom: clamp(44px, 6vw, 72px); }
+.flow__steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; counter-reset: none; }
+.flow__step { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid var(--rule); background: var(--card); }
+.flow__step:not(:last-child)::after {
+  content: ""; position: absolute; top: 50%; right: -13px; width: 10px; height: 10px;
+  border-top: 1px solid var(--sub); border-right: 1px solid var(--sub); transform: translateY(-50%) rotate(45deg);
+}
+.flow__step img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin-bottom: 8px; }
+.flow__no { font-family: var(--latin); font-size: 12px; letter-spacing: 0.2em; color: var(--label); }
+.flow__who { align-self: flex-start; padding: 1px 8px; font-size: 11px; border: 1px solid var(--sub); color: var(--text); }
+.flow__who--a { background: var(--text); color: var(--bg); border-color: var(--text); }
+.flow__who--h { border-style: dashed; }
+.flow__step h4 { font-size: 15px; font-weight: 500; }
+.flow__step p { font-size: 13px; color: var(--sub); }
+.flow__note { margin-top: 18px; max-width: 760px; font-size: 14px; color: var(--sub); }
+@media (max-width: 960px) {
+  .flow__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow__step::after { display: none; }
+}
+@media (max-width: 560px) {
+  .flow__steps { grid-template-columns: minmax(0, 1fr); }
+}
