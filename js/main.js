@@ -85,7 +85,7 @@ const groups = document.querySelectorAll(".group");
 function applyFilter(name) {
   filterButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.filter === name));
   groups.forEach((g) => { g.hidden = name !== "all" && g.dataset.group !== name; });
-  document.querySelectorAll("#sign, #web, #movie, #personal").forEach((section) => {
+  document.querySelectorAll("#arch, #sign, #web, #movie, #personal").forEach((section) => {
     section.hidden = ![...section.querySelectorAll(".group")].some((g) => !g.hidden);
   });
 }
@@ -152,15 +152,16 @@ function showCard(card) {
     v.images.append(fig);
     video.play().catch(() => {}); // if the browser blocks it, the play button is still there
   } else {
-    const src = `images/works/page-${card.dataset.page}.jpg`;
+    // a single image (data-img) or a page of the printed portfolio (data-page)
+    const src = card.dataset.img || `images/works/page-${card.dataset.page}.jpg`;
     const a = document.createElement("a");
     a.href = src;
     a.target = "_blank";
     a.rel = "noopener";
     const img = document.createElement("img");
     img.src = src;
-    img.width = 2001;
-    img.height = 1415;
+    img.width = card.dataset.w || 2001;
+    img.height = card.dataset.h || 1415;
     img.alt = card.querySelector(".card__img").alt;
     a.append(img);
     fig.append(a);
