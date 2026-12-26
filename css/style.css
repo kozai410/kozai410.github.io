@@ -229,6 +229,7 @@ ul, ol { padding: 0; list-style: none; }
   letter-spacing: 0.12em;
 }
 .section__sub { font-size: 14px; color: var(--sub); }
+.section__lead { max-width: 760px; margin-bottom: 28px; font-size: 14px; color: var(--sub); }
 
 /* ---------- work cards ---------- */
 .grid {
