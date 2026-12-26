@@ -85,7 +85,7 @@ const groups = document.querySelectorAll(".group");
 function applyFilter(name) {
   filterButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.filter === name));
   groups.forEach((g) => { g.hidden = name !== "all" && g.dataset.group !== name; });
-  document.querySelectorAll("#arch, #sign, #web, #movie, #personal").forEach((section) => {
+  document.querySelectorAll("#arch, #neon, #sign, #web, #movie, #personal").forEach((section) => {
     section.hidden = ![...section.querySelectorAll(".group")].some((g) => !g.hidden);
   });
 }

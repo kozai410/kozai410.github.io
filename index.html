@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
   <!-- ?v= changes on every update so browsers never mix new HTML with old CSS / JS -->
-  <link rel="stylesheet" href="css/style.css?v=20261226-2">
-  <script src="js/main.js?v=20261226-2" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261226-3">
+  <script src="js/main.js?v=20261226-3" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -23,6 +23,7 @@
     <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
     <nav class="site-header__nav" id="site-nav" aria-label="メインメニュー">
       <a href="#arch">ARCH CG</a>
+      <a href="#neon">AI NEON</a>
       <a href="#sign">SIGN</a>
       <a href="#web">WEB</a>
       <a href="#movie">MOVIE</a>
@@ -83,6 +84,7 @@
       <div class="filter__buttons" role="group" aria-label="カテゴリで絞り込み">
         <button type="button" data-filter="all" aria-pressed="true">ALL</button>
         <button type="button" data-filter="arch" aria-pressed="false">ARCH CG</button>
+        <button type="button" data-filter="neon" aria-pressed="false">AI NEON</button>
         <button type="button" data-filter="sign-3dcg" aria-pressed="false">SIGN 3DCG</button>
         <button type="button" data-filter="sign-drawing" aria-pressed="false">SIGN DRAWING</button>
         <button type="button" data-filter="web" aria-pressed="false">WEB</button>
@@ -113,6 +115,59 @@
       </div>
     </section>
 
+    <!-- ===== AI NEON ===== -->
+    <section class="section" id="neon">
+      <div class="section__head">
+        <h2 class="section__title">AI NEON</h2>
+        <p class="section__sub">生成AIによるネオンサインの自動生成</p>
+      </div>
+      <div class="group" data-group="neon">
+        <p class="section__lead">開発したネオンサインの自動生成ツールで、ロゴ画像から、ネオンで作るための線画と点灯イメージを作成しています。掲載しているロゴはすべてオリジナルの架空のロゴです（左：元のロゴ／右：生成したネオンの点灯イメージ）。</p>
+        <div class="grid">
+          <article class="card" data-img="images/neon/owl.jpg" data-w="1960" data-h="1000">
+            <button class="card__open" type="button">
+              <img class="card__img" src="images/neon/owl-thumb.jpg" width="960" height="490" loading="lazy" alt="フクロウのロゴと、そこから作ったネオンサインの点灯イメージ">
+              <span class="card__meta">02 ／ AI NEON</span>
+              <span class="card__title">OWL</span>
+              <span class="card__jp">フクロウのロゴ</span>
+            </button>
+            <p class="card__desc">シンプルな形のロゴから、オレンジのネオンの点灯イメージを作成。</p>
+            <ul class="tools"><li>Gemini</li><li>Python</li></ul>
+          </article>
+          <article class="card" data-img="images/neon/peacock.jpg" data-w="1960" data-h="1000">
+            <button class="card__open" type="button">
+              <img class="card__img" src="images/neon/peacock-thumb.jpg" width="960" height="490" loading="lazy" alt="孔雀のロゴと、そこから作ったネオンサインの点灯イメージ">
+              <span class="card__meta">03 ／ AI NEON</span>
+              <span class="card__title">PEACOCK</span>
+              <span class="card__jp">月下の孔雀</span>
+            </button>
+            <p class="card__desc">羽の模様が細かい円形のロゴを、線を整理してネオンの点灯イメージに。</p>
+            <ul class="tools"><li>Gemini</li><li>Python</li></ul>
+          </article>
+          <article class="card" data-img="images/neon/deer.jpg" data-w="1960" data-h="1000">
+            <button class="card__open" type="button">
+              <img class="card__img" src="images/neon/deer-thumb.jpg" width="960" height="490" loading="lazy" alt="鹿と薬草のロゴと、そこから作ったネオンサインの点灯イメージ">
+              <span class="card__meta">04 ／ AI NEON</span>
+              <span class="card__title">DEER</span>
+              <span class="card__jp">薬草の鹿</span>
+            </button>
+            <p class="card__desc">鹿と草花を描きこんだ盾形のロゴから、グリーンのネオンの点灯イメージを作成。</p>
+            <ul class="tools"><li>Gemini</li><li>Python</li></ul>
+          </article>
+          <article class="card" data-img="images/neon/ship.jpg" data-w="1960" data-h="1000">
+            <button class="card__open" type="button">
+              <img class="card__img" src="images/neon/ship-thumb.jpg" width="960" height="490" loading="lazy" alt="帆船と羅針盤のロゴと、そこから作ったネオンサインの点灯イメージ">
+              <span class="card__meta">05 ／ AI NEON</span>
+              <span class="card__title">SHIP</span>
+              <span class="card__jp">帆船と羅針盤</span>
+            </button>
+            <p class="card__desc">帆船・波・ロープを描いた円形のロゴから、ブルーのネオンの点灯イメージを作成。</p>
+            <ul class="tools"><li>Gemini</li><li>Python</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== SIGN ===== -->
     <section class="section" id="sign">
       <div class="section__head">
@@ -126,7 +181,7 @@
           <article class="card" data-page="04">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-04.jpg" width="960" height="679" loading="lazy" alt="ポールサインの3DCGパース">
-              <span class="card__meta">02 ／ SIGN 3DCG</span>
+              <span class="card__meta">06 ／ SIGN 3DCG</span>
               <span class="card__title">POLE SIGN</span>
               <span class="card__jp">ポールサイン</span>
             </button>
@@ -136,7 +191,7 @@
           <article class="card" data-page="07">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-07.jpg" width="960" height="679" loading="lazy" alt="壁面サインの3DCGパース">
-              <span class="card__meta">03 ／ SIGN 3DCG</span>
+              <span class="card__meta">07 ／ SIGN 3DCG</span>
               <span class="card__title">WALL SIGN</span>
               <span class="card__jp">壁面サイン</span>
             </button>
@@ -146,7 +201,7 @@
           <article class="card" data-page="09">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-09.jpg" width="960" height="679" loading="lazy" alt="フロア案内サインの3DCGパース">
-              <span class="card__meta">04 ／ SIGN 3DCG</span>
+              <span class="card__meta">08 ／ SIGN 3DCG</span>
               <span class="card__title">FLOOR GUIDE SIGN</span>
               <span class="card__jp">フロア案内サイン</span>
             </button>
@@ -156,7 +211,7 @@
           <article class="card" data-page="11">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-11.jpg" width="960" height="679" loading="lazy" alt="ピクトグラムサインの3DCG">
-              <span class="card__meta">05 ／ SIGN 3DCG</span>
+              <span class="card__meta">09 ／ SIGN 3DCG</span>
               <span class="card__title">PICTOGRAM SIGN</span>
               <span class="card__jp">ピクトグラムサイン</span>
             </button>
@@ -172,7 +227,7 @@
           <article class="card" data-page="05">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-05.jpg" width="960" height="679" loading="lazy" alt="ポールサインの製作図面">
-              <span class="card__meta">06 ／ SIGN DRAWING</span>
+              <span class="card__meta">10 ／ SIGN DRAWING</span>
               <span class="card__title">POLE SIGN</span>
               <span class="card__jp">ポールサイン</span>
             </button>
@@ -182,7 +237,7 @@
           <article class="card" data-page="06">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-06.jpg" width="960" height="679" loading="lazy" alt="スタンドサインの製作図面と構造の検討書">
-              <span class="card__meta">07 ／ SIGN DRAWING</span>
+              <span class="card__meta">11 ／ SIGN DRAWING</span>
               <span class="card__title">STAND SIGN</span>
               <span class="card__jp">スタンドサイン</span>
             </button>
@@ -192,7 +247,7 @@
           <article class="card" data-page="08">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-08.jpg" width="960" height="679" loading="lazy" alt="壁面サインの製作図面">
-              <span class="card__meta">08 ／ SIGN DRAWING</span>
+              <span class="card__meta">12 ／ SIGN DRAWING</span>
               <span class="card__title">WALL SIGN</span>
               <span class="card__jp">壁面サイン</span>
             </button>
@@ -202,7 +257,7 @@
           <article class="card" data-page="10">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-10.jpg" width="960" height="679" loading="lazy" alt="フロア案内サインの製作図面">
-              <span class="card__meta">09 ／ SIGN DRAWING</span>
+              <span class="card__meta">13 ／ SIGN DRAWING</span>
               <span class="card__title">FLOOR GUIDE SIGN</span>
               <span class="card__jp">フロア案内サイン</span>
             </button>
@@ -212,7 +267,7 @@
           <article class="card" data-page="12">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-12.jpg" width="960" height="679" loading="lazy" alt="サイン計画の図面">
-              <span class="card__meta">10 ／ SIGN DRAWING</span>
+              <span class="card__meta">14 ／ SIGN DRAWING</span>
               <span class="card__title">SIGN PLAN</span>
               <span class="card__jp">サイン計画</span>
             </button>
@@ -234,7 +289,7 @@
           <article class="card" data-page="13">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-13.jpg" width="960" height="679" loading="lazy" alt="セルフ脱毛サロン clear のWebサイト">
-              <span class="card__meta">11 ／ WEB</span>
+              <span class="card__meta">15 ／ WEB</span>
               <span class="card__title">clear</span>
               <span class="card__jp">セルフ脱毛サロンのWebサイト</span>
             </button>
@@ -244,7 +299,7 @@
           <article class="card" data-page="14" data-link="https://www.forever-sign.com/">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-14.jpg" width="960" height="679" loading="lazy" alt="株式会社フォーエバーのコーポレートサイト">
-              <span class="card__meta">12 ／ WEB</span>
+              <span class="card__meta">16 ／ WEB</span>
               <span class="card__title">FOREVER</span>
               <span class="card__jp">看板メーカーのコーポレートサイト</span>
             </button>
@@ -266,7 +321,7 @@
           <article class="card card--video" data-video="videos/signage-39nail.mp4" data-poster="images/posters/signage-39nail.jpg" data-w="1080" data-h="1920">
             <button class="card__open" type="button">
               <span class="card__media"><img class="card__img" src="images/posters/signage-39nail.jpg" width="720" height="1280" loading="lazy" alt="ネイルサロン 39NAIL のサイネージ動画"><span class="card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z"/></svg></span></span>
-              <span class="card__meta">13 ／ MOVIE</span>
+              <span class="card__meta">17 ／ MOVIE</span>
               <span class="card__title">39NAIL</span>
               <span class="card__jp">ネイルサロンのサイネージ動画</span>
             </button>
@@ -276,12 +331,22 @@
           <article class="card card--video" data-video="videos/aquarium-3dcg.mp4" data-poster="images/posters/aquarium-3dcg.jpg" data-w="1920" data-h="1080">
             <button class="card__open" type="button">
               <span class="card__media"><img class="card__img" src="images/posters/aquarium-3dcg.jpg" width="1280" height="720" loading="lazy" alt="アクアリウムの3DCGアニメーション"><span class="card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z"/></svg></span></span>
-              <span class="card__meta">14 ／ MOVIE</span>
+              <span class="card__meta">18 ／ MOVIE</span>
               <span class="card__title">AQUARIUM</span>
               <span class="card__jp">アクアリウムの3DCGアニメーション（自主制作）</span>
             </button>
             <p class="card__desc">モデリング段階のグレーの画面から、完成したレンダリングへ切り替わる3DCGアニメーション。</p>
             <ul class="tools"><li>1920×1080</li><li>10秒</li><li>Blender</li><li>After Effects</li></ul>
+          </article>
+          <article class="card card--video" data-video="videos/uruhada-line.mp4" data-poster="images/posters/uruhada-line.jpg" data-w="1080" data-h="1080">
+            <button class="card__open" type="button">
+              <span class="card__media"><img class="card__img" src="images/posters/uruhada-line.jpg" width="720" height="720" loading="lazy" alt="架空の美容液ブランド uruhada のLINE広告動画"><span class="card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z"/></svg></span></span>
+              <span class="card__meta">19 ／ MOVIE</span>
+              <span class="card__title">uruhada</span>
+              <span class="card__jp">美容液のLINE広告動画（自主制作）</span>
+            </button>
+            <p class="card__desc">架空の美容液ブランド「uruhada」の、LINE広告用の正方形の動画。肌の悩みのチャットから商品紹介、LINEの友だち追加へつなげる構成です。</p>
+            <ul class="tools"><li>正方形 1080×1080</li><li>8秒</li><li>After Effects</li></ul>
           </article>
         </div>
       </div>
@@ -295,10 +360,20 @@
       </div>
       <div class="group" data-group="personal">
         <div class="grid">
+          <article class="card" data-img="images/personal/pink-room.jpg" data-w="1920" data-h="1080">
+            <button class="card__open" type="button">
+              <img class="card__img" src="images/personal/pink-room-thumb.jpg" width="960" height="540" loading="lazy" alt="ピンクを基調にした部屋の3DCG">
+              <span class="card__meta">20 ／ 3DCG</span>
+              <span class="card__title">PINK ROOM</span>
+              <span class="card__jp">ピンクの部屋</span>
+            </button>
+            <p class="card__desc">Blenderで制作した、ピンクを基調にした部屋の3DCG。エッグチェアやぬいぐるみ、ハートのバルーン、ネオンのある空間です。</p>
+            <ul class="tools"><li>Blender</li></ul>
+          </article>
           <article class="card" data-page="16">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-16.jpg" width="960" height="679" loading="lazy" alt="水槽のある部屋の3DCG">
-              <span class="card__meta">15 ／ 3DCG</span>
+              <span class="card__meta">21 ／ 3DCG</span>
               <span class="card__title">AQUARIUM</span>
               <span class="card__jp">アクアリウム</span>
             </button>
@@ -308,7 +383,7 @@
           <article class="card" data-page="17">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-17.jpg" width="960" height="679" loading="lazy" alt="教室の3DCG">
-              <span class="card__meta">16 ／ 3DCG</span>
+              <span class="card__meta">22 ／ 3DCG</span>
               <span class="card__title">CLASSROOM</span>
               <span class="card__jp">教室</span>
             </button>
@@ -318,7 +393,7 @@
           <article class="card" data-page="18">
             <button class="card__open" type="button">
               <img class="card__img" src="images/thumbs/page-18.jpg" width="960" height="679" loading="lazy" alt="ビルの3DCG">
-              <span class="card__meta">17 ／ 3DCG</span>
+              <span class="card__meta">23 ／ 3DCG</span>
               <span class="card__title">BUILDING</span>
               <span class="card__jp">建物と背景の合成</span>
             </button>
